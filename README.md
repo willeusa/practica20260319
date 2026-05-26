@@ -1,3 +1,5 @@
+# **Actividad Práctica**
+
 Responde a los siguientes retos en tu XPath Notebook.
 
 * **Reto 1: Filtrado por contenido y estado.** El departamento de desarrollo necesita actualizar su bibliografía sobre diseño. Obtén los títulos de todos los recursos cuya categoría sea 'CSS' y que, además, estén marcados como disponibles (true).  
